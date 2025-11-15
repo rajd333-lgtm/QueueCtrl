@@ -1,0 +1,25 @@
+{
+  "name": "queuectl",
+  "version": "1.0.0",
+  "description": "CLI-based background job queue system",
+  "main": "queuectl.js",
+  "bin": {
+    "queuectl": "./queuectl.js"
+  },
+  "scripts": {
+    "test": "node run_tests.js",
+    "demo": "node run_demo.js"
+  },
+  "keywords": [
+    "queue",
+    "job",
+    "cli",
+    "background"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "commander": "^14.0.2",
+    "sqlite3": "^5.1.7"
+  }
+}
